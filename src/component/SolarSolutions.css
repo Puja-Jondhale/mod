@@ -1,0 +1,53 @@
+.solar-solutions{
+  background-image: url("/Pawan-Urja.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 100px 0;
+}
+
+.solutions-overlay{
+  width: 90%;
+  margin: auto;
+  text-align: center;
+}
+
+.solar-header h1{
+  color: white;
+  font-size: 40px;
+}
+
+.solar-header p{
+  color: white;
+  margin-top: 10px;
+}
+
+.solar-cards{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+  margin-top: 60px;
+}
+
+.solar-card{
+  background: #f5f1ea;
+  padding: 30px;
+  text-align: left;
+}
+
+.solar-card h3{
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.solar-card p{
+  font-size: 14px;
+  color: #555;
+}
+
+.solar-card button{
+  margin-top: 15px;
+  padding: 8px 14px;
+  border: 1px solid #999;
+  background: transparent;
+  cursor: pointer;
+}

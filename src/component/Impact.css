@@ -1,0 +1,82 @@
+.impact-section{
+  width:100%;
+  padding:80px 8%;
+  background:#f4efe7;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+.impact-container{
+  display:flex;
+  align-items:stretch;
+  background:#f4efe7;
+}
+
+/* IMAGE */
+
+.impact-image{
+  flex:1;
+}
+
+.impact-image img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+/* CONTENT */
+
+.impact-content{
+  flex:1;
+  padding:60px;
+  background:#f4efe7;
+}
+
+.impact-content h2{
+  font-size:40px;
+  margin-bottom:40px;
+  color:#222;
+}
+
+/* STATS GRID */
+
+.impact-stats{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+}
+
+.stat h3{
+  font-size:28px;
+  margin-bottom:5px;
+  color:#111;
+}
+
+.stat h4{
+  font-size:16px;
+  margin-bottom:10px;
+  color:#333;
+}
+
+.stat p{
+  font-size:14px;
+  color:#666;
+  line-height:1.5;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+  .impact-container{
+    flex-direction:column;
+  }
+
+  .impact-content{
+    padding:40px 20px;
+  }
+
+  .impact-stats{
+    grid-template-columns:1fr;
+  }
+
+}

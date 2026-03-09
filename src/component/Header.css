@@ -1,0 +1,58 @@
+.header{
+  position: fixed;      /* keeps navbar at top */
+  top: 0;
+  left: 0;
+  width: 100%;          /* full width */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  color: white;
+  z-index: 10;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo-icon{
+background:#ffd699;
+padding:6px;
+border-radius:50%;
+}
+
+.nav{
+display:flex;
+gap:30px;
+}
+
+.nav a{
+text-decoration:none;
+color:white;
+font-size:16px;
+}
+
+.buttons{
+display:flex;
+color: black;
+gap:10px;
+}
+
+.contact{
+background:rgb(17, 15, 15);
+border:none;
+padding:8px 18px;
+border-radius:20px;
+cursor:pointer;
+}
+
+.register{
+background:transparent;
+border:1px solid white;
+padding:8px 18px;
+border-radius:20px;
+color:white;
+cursor:pointer;
+}

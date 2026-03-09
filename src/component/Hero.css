@@ -1,0 +1,37 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  overflow-x:hidden;
+}
+
+.hero{
+  width:100vw;
+  height:100vh;
+  background-image:url("/solar-1.jpg");
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.overlay{
+  text-align:center;
+  color:#f5d3a2;
+  background:rgba(0,0,0,0.4);
+  padding:40px;
+  border-radius:10px;
+}
+
+.quote{
+  background:rgb(17, 15, 15);
+border:none;
+padding:8px 18px;
+border-radius:20px;
+cursor:pointer;
+}

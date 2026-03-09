@@ -1,0 +1,75 @@
+.eco-section{
+  width:100%;
+  min-height:80vh;
+  background:#eae6df;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:80px 40px;
+}
+
+.eco-container{
+  width:1200px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  position:relative;
+}
+
+.eco-left{
+  width:40%;
+}
+
+.eco-left h2{
+  font-size:32px;
+  font-weight:500;
+  margin-bottom:40px;
+}
+
+.eco-number{
+  font-size:80px;
+  font-weight:500;
+  margin:20px 0;
+}
+
+.eco-left h3,
+.eco-right h3{
+  font-size:20px;
+  margin-bottom:10px;
+}
+
+.eco-left p,
+.eco-right p{
+  color:#555;
+  font-size:14px;
+  line-height:1.6;
+}
+
+.eco-right{
+  width:40%;
+  text-align:right;
+}
+
+.eco-description{
+  font-size:14px;
+  color:#777;
+  margin-bottom:40px;
+}
+
+.eco-divider{
+  width:1px;
+  height:250px;
+  background:#999;
+  position:relative;
+}
+
+.circle{
+  width:30px;
+  height:30px;
+  background:black;
+  border-radius:50%;
+  position:absolute;
+  top:50%;
+  left:-15px;
+  transform:translateY(-50%);
+}

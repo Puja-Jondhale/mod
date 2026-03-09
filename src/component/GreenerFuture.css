@@ -1,0 +1,36 @@
+.future-section{
+  background:#f5efe6;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:80px 60px;
+}
+
+.future-left img,
+.future-right img{
+  width:220px;
+  opacity:0.6;
+}
+
+.future-content{
+  text-align:center;
+}
+
+.future-content h1{
+  font-size:42px;
+  font-weight:600;
+  margin-bottom:30px;
+}
+
+.future-btn{
+  background:#1f1f1f;
+  color:white;
+  border:none;
+  padding:12px 28px;
+  font-size:16px;
+  cursor:pointer;
+}
+
+.future-btn:hover{
+  background:black;
+}
